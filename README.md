@@ -205,6 +205,7 @@ git clone https://github.com/scpark20/SteRL-VLA.git
 
 | 책 | 내용 | 저장소 |
 |---|---|---|
+| [강화학습 총정리 교과서](https://scpark20.github.io/SteRL-AllinOne/allinone_rl_book.html) | 아래 네 권을 한 권으로 엮은 책 | [SteRL-AllinOne](https://github.com/scpark20/SteRL-AllinOne) |
 | [밑바닥부터 시작하는 강화학습](https://scpark20.github.io/SteRL/rl_book.html) | 강화학습의 기초. Bandit부터 PPO, SAC, DreamerV3까지 | [SteRL](https://github.com/scpark20/SteRL) |
 | [VLA에 적용된 강화학습 기법 총정리 교과서](https://scpark20.github.io/SteRL-VLA/vla_rl_book.html) | 로봇을 움직이는 VLA에 쓰인 강화학습 | 이 저장소 |
 | [LLM에 적용된 강화학습 기법 총정리 교과서](https://scpark20.github.io/SteRL-LLM/llm_rl_book.html) | LLM에 쓰인 강화학습 | [SteRL-LLM](https://github.com/scpark20/SteRL-LLM) |
